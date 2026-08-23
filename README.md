@@ -11,6 +11,10 @@ BikeFit walks a rider through a short, hands-free capture routine:
 3. A 30-second recording automatically tracks the rider's right-side joints (wrist, elbow, shoulder, hip, knee, ankle) using Apple's Vision framework, capturing the frames of maximum and minimum knee extension.
 4. A report screen shows both extension frames with the tracked skeleton overlaid, plus measured angles (knee, hip, torso, shoulder, elbow) against target ranges, color-coded by how far each is out of range.
 
+### Sample Report
+
+![Sample bike fit report](docs/sample-report.jpeg)
+
 ## Requirements
 
 - Xcode 16 or later
